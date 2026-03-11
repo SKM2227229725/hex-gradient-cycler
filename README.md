@@ -2,6 +2,7 @@
 
 A simple web project to change background gradients using **hex colors**.  
 Click the buttons to cycle through multiple gradients. CSS code updates dynamically.
+ only basic  project  for the  any  website  used as  for the requrement .
 
 ## Features
 - Two buttons with hex colors.
@@ -15,4 +16,5 @@ Click the buttons to cycle through multiple gradients. CSS code updates dynamica
 3. Copy the CSS code if needed.
 
 ## Tech
-HTML | CSS | JavaScript
+HTML | CSS | JavaScript  
+
